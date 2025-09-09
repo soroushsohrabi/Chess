@@ -18,8 +18,8 @@ This project is a simplified chess game implemented in Python. It allows two pla
 
 Clone the repository and move into the project directory:
 ```bash
-git clone https://github.com/soroushsohrabi/chess-game.git
-cd chess
+git clone https://github.com/soroushsohrabi/Chess.git
+cd Chess
 ```
 
 This project only relies on Python's standard library. No external dependencies are required.  
